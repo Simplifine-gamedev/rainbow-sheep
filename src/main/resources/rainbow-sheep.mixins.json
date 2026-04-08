@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.orca.rainbowsheep.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "SheepEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

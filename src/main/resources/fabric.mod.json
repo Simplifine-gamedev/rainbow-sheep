@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "rainbow-sheep",
+  "version": "1.0.0",
+  "name": "Rainbow Sheep",
+  "description": "Makes all sheep spawn with random rainbow wool colors. Every 5 seconds, each sheep changes to a random color automatically.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.orca.rainbowsheep.RainbowSheep"]
+  },
+  "mixins": ["rainbow-sheep.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
